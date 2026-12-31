@@ -1,0 +1,48 @@
+{
+  "name": "@physmatlab/exactsynth-mcp",
+  "version": "1.0.0",
+  "description": "Air-gapped local stdio MCP server & 4.3 KB zero-import WASM32 post-synthesis silicon leakage ECO and NLDM PPA verifier for Claude Code, Cursor & AI-for-EDA agents.",
+  "type": "module",
+  "license": "MIT",
+  "author": "PhysMat Lab <hello@physmatlab.com>",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "mcp_server.mjs",
+    "exactsynth_core.wasm",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "exactsynth-mcp": "./mcp_server.mjs"
+  },
+  "scripts": {
+    "start": "node ./mcp_server.mjs",
+    "test": "node ./test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "eda",
+    "verilog",
+    "liberty",
+    "multi-vt",
+    "leakage",
+    "eco",
+    "openroad",
+    "yosys",
+    "wasm32",
+    "ai-for-eda"
+  ],
+  "homepage": "https://physmatlab.com/exactsynth.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/physmat-lab/exactsynth-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/physmat-lab/exactsynth-mcp/issues"
+  }
+}
